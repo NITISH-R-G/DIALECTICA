@@ -38,16 +38,6 @@
       ],
       "classes": []
     },
-    "server.py": {
-      "imports": [
-        "__future__",
-        "os",
-        "sys",
-        "echo_env.server.app"
-      ],
-      "functions": [],
-      "classes": []
-    },
     "sitecustomize.py": {
       "imports": [
         "__future__",
@@ -57,12 +47,12 @@
       "functions": [],
       "classes": []
     },
-    "server/__init__.py": {
+    "server.py": {
       "imports": [
         "__future__",
         "os",
         "sys",
-        "echo_env.server.echo_environment"
+        "echo_env.server.app"
       ],
       "functions": [],
       "classes": []
@@ -97,9 +87,34 @@
       "functions": [],
       "classes": []
     },
+    "server/__init__.py": {
+      "imports": [
+        "__future__",
+        "os",
+        "sys",
+        "echo_env.server.echo_environment"
+      ],
+      "functions": [],
+      "classes": []
+    },
     "src/contract_env/__init__.py": {
       "imports": [],
       "functions": [],
+      "classes": []
+    },
+    "src/contract_env/server/app.py": {
+      "imports": [
+        "__future__",
+        "contract_environment",
+        "openenv.core.env_server.http_server",
+        "openenv.core.env_server.mcp_types",
+        "uvicorn",
+        "openenv.core.env_server.http_server",
+        "openenv.core.env_server.mcp_types"
+      ],
+      "functions": [
+        "main"
+      ],
       "classes": []
     },
     "src/contract_env/server/contract_environment.py": {
@@ -137,28 +152,6 @@
         "ContractComplianceEnvironment"
       ]
     },
-    "src/contract_env/server/app.py": {
-      "imports": [
-        "__future__",
-        "contract_environment",
-        "openenv.core.env_server.http_server",
-        "openenv.core.env_server.mcp_types",
-        "uvicorn",
-        "openenv.core.env_server.http_server",
-        "openenv.core.env_server.mcp_types"
-      ],
-      "functions": [
-        "main"
-      ],
-      "classes": []
-    },
-    "src/echo_env/__init__.py": {
-      "imports": [
-        "models"
-      ],
-      "functions": [],
-      "classes": []
-    },
     "src/echo_env/models.py": {
       "imports": [
         "pydantic",
@@ -171,9 +164,9 @@
         "EchoObservation"
       ]
     },
-    "src/echo_env/server/__init__.py": {
+    "src/echo_env/__init__.py": {
       "imports": [
-        "echo_environment"
+        "models"
       ],
       "functions": [],
       "classes": []
@@ -215,6 +208,13 @@
       "classes": [
         "EchoEnvironment"
       ]
+    },
+    "src/echo_env/server/__init__.py": {
+      "imports": [
+        "echo_environment"
+      ],
+      "functions": [],
+      "classes": []
     }
   },
   "entrypoints": [
